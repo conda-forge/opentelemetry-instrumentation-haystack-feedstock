@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-haystack
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_haystack-${{ version }}.tar.gz
-  sha256: cb39357d5ebc2c36bcce72dc2cb655bf14869528ca95dbf34641b73596aae976
+  sha256: ad748ba205e67f34c9ab0e1b8d649c16c2a6f4538d42e09d9c8c6ba4c710dfc9
 
 build:
   number: 0
